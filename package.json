@@ -1,0 +1,36 @@
+{
+  "name": "medicare-risk-rule-infer",
+  "version": "1.0.0",
+  "description": "医保风控规则反向推断与自检台 - 基于历史拒付案例推断医保风控规则",
+  "main": "bin/cli.js",
+  "bin": {
+    "medicare-risk": "bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node bin/cli.js",
+    "postinstall": "npm run build"
+  },
+  "keywords": [
+    "medicare",
+    "healthcare",
+    "rule-mining",
+    "causal-inference",
+    "medical-insurance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.5",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^8.2.5",
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

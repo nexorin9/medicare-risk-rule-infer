@@ -1,0 +1,276 @@
+{
+  "rules": [
+    {
+      "rule_id": "R_DIA_J44101__DENIAL",
+      "antecedent": [
+        "DIA_J44101"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.09,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当诊断编码J44101时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议核查诊断编码J44101的计费合理性"
+    },
+    {
+      "rule_id": "R_DEPT_肾内科__DENIAL",
+      "antecedent": [
+        "DEPT_肾内科"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.1,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当科室肾内科时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议对该类结算组合进行重点审核"
+    },
+    {
+      "rule_id": "R_DIA_J189__DENIAL",
+      "antecedent": [
+        "DIA_J189"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.08,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当诊断编码J189时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议核查诊断编码J189的计费合理性"
+    },
+    {
+      "rule_id": "R_DEPT_肾内科__DENIAL",
+      "antecedent": [
+        "DEPT_肾内科"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.1,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当科室肾内科时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议对该类结算组合进行重点审核"
+    },
+    {
+      "rule_id": "R_DIA_I10__DENIAL",
+      "antecedent": [
+        "DIA_I10"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.13,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当诊断编码I10时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议核查诊断编码I10的计费合理性"
+    },
+    {
+      "rule_id": "R_BIL_A10BD02__DENIAL",
+      "antecedent": [
+        "BIL_A10BD02"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.08,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当计费项目A10BD02时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议核查计费项目A10BD02的计费合理性"
+    },
+    {
+      "rule_id": "R_DEPT_内分泌科__DENIAL",
+      "antecedent": [
+        "DEPT_内分泌科"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.13,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当科室内分泌科时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议对该类结算组合进行重点审核"
+    },
+    {
+      "rule_id": "R_DEPT_肾内科__DENIAL",
+      "antecedent": [
+        "DEPT_肾内科"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.1,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当科室肾内科时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议对该类结算组合进行重点审核"
+    },
+    {
+      "rule_id": "R_DIA_N189__DENIAL",
+      "antecedent": [
+        "DIA_N189"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.1,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当诊断编码N189时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议核查诊断编码N189的计费合理性"
+    },
+    {
+      "rule_id": "R_DIA_N189__DENIAL",
+      "antecedent": [
+        "DIA_N189"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.1,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当诊断编码N189时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议核查诊断编码N189的计费合理性"
+    },
+    {
+      "rule_id": "R_BIL_M02AX01__DENIAL",
+      "antecedent": [
+        "BIL_M02AX01"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.09,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当计费项目M02AX01时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议核查计费项目M02AX01的计费合理性"
+    },
+    {
+      "rule_id": "R_DEPT_呼吸内科__DENIAL",
+      "antecedent": [
+        "DEPT_呼吸内科"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.13,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当科室呼吸内科时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议对该类结算组合进行重点审核"
+    },
+    {
+      "rule_id": "R_INS_城镇职工基本医疗保险__DENIAL",
+      "antecedent": [
+        "INS_城镇职工基本医疗保险"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.71,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当医保类型镇职工基本医疗保险时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议对该类结算组合进行重点审核"
+    },
+    {
+      "rule_id": "R_BIL_C10AA01__DENIAL",
+      "antecedent": [
+        "BIL_C10AA01"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.47,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当计费项目C10AA01时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议核查计费项目C10AA01的计费合理性"
+    },
+    {
+      "rule_id": "R_DIA_E119__DENIAL",
+      "antecedent": [
+        "DIA_E119"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.17,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当诊断编码E119时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议核查诊断编码E119的计费合理性"
+    },
+    {
+      "rule_id": "R_BIL_R03AK03__DENIAL",
+      "antecedent": [
+        "BIL_R03AK03"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.09,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当计费项目R03AK03时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议核查计费项目R03AK03的计费合理性"
+    },
+    {
+      "rule_id": "R_DIA_J459__DENIAL",
+      "antecedent": [
+        "DIA_J459"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.09,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当诊断编码J459时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议核查诊断编码J459的计费合理性"
+    },
+    {
+      "rule_id": "R_BIL_A11HA04__DENIAL",
+      "antecedent": [
+        "BIL_A11HA04"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.15,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当计费项目A11HA04时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议核查计费项目A11HA04的计费合理性"
+    },
+    {
+      "rule_id": "R_BIL_R03AK03__DENIAL",
+      "antecedent": [
+        "BIL_R03AK03"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.09,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当计费项目R03AK03时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议核查计费项目R03AK03的计费合理性"
+    },
+    {
+      "rule_id": "R_DEPT_心内科__DENIAL",
+      "antecedent": [
+        "DEPT_心内科"
+      ],
+      "consequent": "DENIAL",
+      "support": 0.16,
+      "confidence": 1.0,
+      "lift": 2.381,
+      "risk_level": "medium",
+      "description": "当科室心内科时，拒付置信度100.0%，提升度2.38倍",
+      "suggestion": "建议对该类结算组合进行重点审核"
+    }
+  ],
+  "summary": {
+    "total_frequent_itemsets": 269,
+    "by_size": {
+      "1": 29,
+      "2": 83,
+      "3": 98,
+      "4": 59
+    },
+    "total_association_rules": 1018,
+    "min_support": 0.08,
+    "min_confidence": 0.6
+  }
+}

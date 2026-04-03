@@ -1,0 +1,14 @@
+# 医保风控规则反向推断与自检台 - Python依赖
+# Core dependencies (standard library only - listed for reference)
+# No external dependencies required for core functionality
+
+# Optional: Excel文件支持 (如需加载 .xlsx/.xls 文件)
+pandas>=1.5.0
+openpyxl>=3.0.0
+
+# Optional: 如使用本地 LLM 模型 (如 Ollama)
+# 无需额外安装，使用标准库 urllib.request
+
+# Development dependencies (uncomment if needed)
+# pytest>=7.0.0
+# pytest-cov>=4.0.0

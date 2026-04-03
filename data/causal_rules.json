@@ -1,0 +1,36 @@
+{
+  "causal_rules": [
+    {
+      "rule_id": "NEC_BIL_C10AA01",
+      "condition": "BIL_C10AA01",
+      "causal_type": "necessary",
+      "causal_score": 0.1157,
+      "description": "必要条件：计费项目C10AA01（出现率52.4%）",
+      "explanation": "该条件在52.4%的拒付案例中出现，是判别拒付的重要依据"
+    },
+    {
+      "rule_id": "SUF_BIL_N02BE01",
+      "condition": "BIL_N02BE01",
+      "causal_type": "sufficient",
+      "causal_score": -0.0553,
+      "description": "充分条件：计费项目N02BE01（出现率97.6%）",
+      "explanation": "出现该条件时拒付率为97.6%，是基础拒付率(42.0%)的2.32倍"
+    },
+    {
+      "rule_id": "SUF_INS_城镇职工基本医疗保险",
+      "condition": "INS_城镇职工基本医疗保险",
+      "causal_type": "sufficient",
+      "causal_score": -0.1186,
+      "description": "充分条件：医保类型城镇职工基本医疗保险（出现率66.7%）",
+      "explanation": "出现该条件时拒付率为66.7%，是基础拒付率(42.0%)的1.59倍"
+    }
+  ],
+  "summary": {
+    "total_causal_rules": 3,
+    "necessary_conditions_count": 1,
+    "sufficient_conditions_count": 2,
+    "base_denial_rate": 0.42,
+    "n_denial_records": 42,
+    "n_normal_records": 58
+  }
+}

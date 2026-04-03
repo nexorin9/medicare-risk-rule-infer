@@ -1,0 +1,94 @@
+{
+  "denial_reasons": [
+    {
+      "code": "D001",
+      "description": "诊断与手术操作不匹配",
+      "category": "诊疗合理性",
+      "suggestion": "检查诊断编码与手术操作编码的一致性，确保ICD编码与手术操作对应"
+    },
+    {
+      "code": "D002",
+      "description": "计费项目与诊断不相关",
+      "category": "计费合理性",
+      "suggestion": "核对计费项目是否与当前诊断相关，删除不相关计费项目"
+    },
+    {
+      "code": "D003",
+      "description": "药品用量超出说明书范围",
+      "category": "药品合理性",
+      "suggestion": "核查药品剂量是否符合说明书和医保限定条件，必要时提供用药依据"
+    },
+    {
+      "code": "D004",
+      "description": "诊疗项目重复计费",
+      "category": "计费规范性",
+      "suggestion": "检查是否存在同一项目多次计费情况，删除重复计费"
+    },
+    {
+      "code": "D005",
+      "description": "手术操作与主诊断不符",
+      "category": "诊疗合理性",
+      "suggestion": "核实手术操作的临床必要性，确保与主诊断相符"
+    },
+    {
+      "code": "D006",
+      "description": "限制性药品无用药依据",
+      "category": "药品合理性",
+      "suggestion": "如使用医保限制用药，需提供相应的医学证据或检查报告"
+    },
+    {
+      "code": "D007",
+      "description": "检查项目过度组合",
+      "category": "检查合理性",
+      "suggestion": "评估检查项目的临床必要性，避免不必要的组合检查"
+    },
+    {
+      "code": "D008",
+      "description": "住院天数超出合理范围",
+      "category": "住院合理性",
+      "suggestion": "核查住院时间的临床必要性，提供延长住院的医学依据"
+    },
+    {
+      "code": "D009",
+      "description": "中医适宜技术滥用",
+      "category": "诊疗合理性",
+      "suggestion": "规范中医适宜技术的适应症和使用频次"
+    },
+    {
+      "code": "D010",
+      "description": "一次性耗材重复计费",
+      "category": "计费规范性",
+      "suggestion": "核查一次性耗材计费数量，确保与实际使用一致"
+    },
+    {
+      "code": "D011",
+      "description": "诊断编码选择错误",
+      "category": "编码准确性",
+      "suggestion": "核对主诊断和副诊断编码，确保选择最准确反映诊疗情况的编码"
+    },
+    {
+      "code": "D012",
+      "description": "手术等级与收费标准不匹配",
+      "category": "计费规范性",
+      "suggestion": "核实手术等级对应的收费标准，确保收费与手术实际等级一致"
+    },
+    {
+      "code": "D013",
+      "description": "药品适应症不符",
+      "category": "药品合理性",
+      "suggestion": "核查药品使用是否符合医保报销适应症条件"
+    },
+    {
+      "code": "D014",
+      "description": "未完成必须完成的诊疗项目",
+      "category": "诊疗完整性",
+      "suggestion": "确保诊疗项目完整执行，如缺少必要检查需补充或说明原因"
+    },
+    {
+      "code": "D015",
+      "description": "会诊记录缺失",
+      "category": "诊疗完整性",
+      "suggestion": "如涉及多学科会诊，确保会诊记录完整"
+    }
+  ]
+}
